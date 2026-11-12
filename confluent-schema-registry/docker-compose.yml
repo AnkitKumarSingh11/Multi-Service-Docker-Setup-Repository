@@ -3,7 +3,7 @@ version: "3.1"
 services:
   confluent-schema-registry:
     container_name: schema-registry-container
-    image: bitnami/schema-registry:latest
+    image: soldevelo/schema-registry:latest
 
     ports:
       - "8081:8081"
